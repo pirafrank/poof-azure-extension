@@ -6,6 +6,6 @@
   "main": "index.js",
   "dependencies": {
     "azure-pipelines-task-lib": "5.283.0",
-    "sigstore": "5.0.1"
+    "sigstore": "5.0.2"
   }
 }
